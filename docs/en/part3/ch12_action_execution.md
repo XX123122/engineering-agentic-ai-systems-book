@@ -592,7 +592,7 @@ When execution ends in `unknown`, Chapter 12 hands an unresolved record into the
 
 <a id="ref-12-2"></a>
 
-[2] Featonby M (n.d.) *Making retries safe with idempotent APIs*. Amazon Builders’ Library. See caller request identity, ACID, semantic equivalence, late arrivals, and differing intents. [Article](https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-APIs/)
+[2] Featonby M (n.d.) *Making retries safe with idempotent APIs*. Amazon Builders’ Library. See caller request identity, ACID, semantic equivalence, late arrivals, and differing intents. [Article](https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-apis/)
 
 <a id="ref-12-3"></a>
 
@@ -608,7 +608,7 @@ When execution ends in `unknown`, Chapter 12 hands an unresolved record into the
 
 <a id="ref-12-6"></a>
 
-[6] Garcia-Molina H, Salem K (1987) *Sagas*. Proceedings of ACM SIGMOD, pp 249–259. <https://doi.org/10.1145/38713.38742>. See compensation and intermediate visibility on printed page 250 and Other Errors on pages 254–255. Sources include the DOI and a publicly available university scan.
+[6] Garcia-Molina H, Salem K (1987) *Sagas*. Proceedings of ACM SIGMOD, pp 249–259. <https://doi.org/10.1145/38713.38742>. See compensation and intermediate visibility on printed page 250 and Other Errors on pages 254–255.
 
 <a id="ref-12-7"></a>
 

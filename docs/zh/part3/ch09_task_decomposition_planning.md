@@ -253,7 +253,7 @@ VAL将计划验证建立在明确的PDDL语义上，并覆盖比本章更丰富�
 
 若有 $F$ 个二值命题，费用和时间预算 $B$ 与 $T$ 取非负整数，状态空间至多有 $2^F(B+1)(T+1)$ 个元素。取 $F=10$、$B=20$、$T=10$，上界为 $2^{10}\times21\times11=236{,}544$。程序以事实集合和两项累计消耗共同标识状态，排除超过资源约束的动作，跳过不改变事实的动作。后一项简化要求等待或重复执行不会带来模型未记录的收益。访问状态的数量另有上限，超限返回 `UNKNOWN`。若已穷尽允许的状态仍未达到目标，才有依据报告 `UNSAT_MODEL`。
 
-LLM-Modulo提出由模型生成候选、外部critics检查硬软约束的框架[6](#ref-9-6)。本章采用候选与可信检查分工，但不把这篇立场论文的标题当作所有模型在任意任务下都不能规划的定理。无论候选来自LLM、人工还是模板，硬约束检查的依据和适用范围都应独立说明。
+在 LLM-Modulo 框架中，模型提出候选计划，外部评估器检查硬约束并评估软约束的满足程度[6](#ref-9-6)。本章采用候选与可信检查分工，但不把这篇立场论文的标题当作所有模型在任意任务下都不能规划的定理。无论候选来自LLM、人工还是模板，硬约束检查的依据和适用范围都应独立说明。
 
 ### 9.3.6 静态有效仍会执行失败
 
@@ -565,7 +565,7 @@ CH09-SYN-14 与 CH09-SYN-15 的候选都通过了静态检查，目标在模型�
 
 <a id="ref-9-6"></a>
 
-[6] Kambhampati, S., et al. (2024). Position: LLMs Can't Plan, But Can Help Planning in LLM-Modulo Frameworks. arXiv:2402.01817v3，2024-06-12。 [原文](https://arxiv.org/abs/2402.01817v3)
+[6] Kambhampati, S., et al. (2024). Position: LLMs Can't Plan, But Can Help Planning in LLM-Modulo Frameworks. *Proceedings of the 41st International Conference on Machine Learning*, [PMLR 235:22895–22907](https://proceedings.mlr.press/v235/kambhampati24a.html)。arXiv:2402.01817v3，2024-06-12。 [原文](https://arxiv.org/abs/2402.01817v3)
 
 <a id="ref-9-7"></a>
 

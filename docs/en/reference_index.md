@@ -184,7 +184,7 @@ An entry records the source cited. It does not establish independent replication
 
 [[5](part3/ch09_task_decomposition_planning.md#ref-9-5)] Valmeekam K, Marquez M, Sreedharan S, Kambhampati S (2023) On the planning abilities of large language models: A critical investigation. *Advances in Neural Information Processing Systems (NeurIPS)* 36. <https://doi.org/10.52202/075280-3320>
 
-[[6](part3/ch09_task_decomposition_planning.md#ref-9-6)] Kambhampati S, et al. (2024) Position: LLMs can't plan, but can help planning in LLM-Modulo frameworks. [arXiv:2402.01817v3](https://arxiv.org/abs/2402.01817v3), 2024-06-12.
+[[6](part3/ch09_task_decomposition_planning.md#ref-9-6)] Kambhampati S, et al. (2024) Position: LLMs can't plan, but can help planning in LLM-Modulo frameworks. *Proceedings of the 41st International Conference on Machine Learning*, [PMLR 235:22895–22907](https://proceedings.mlr.press/v235/kambhampati24a.html). [arXiv:2402.01817v3](https://arxiv.org/abs/2402.01817v3), 2024-06-12.
 
 [[7](part3/ch09_task_decomposition_planning.md#ref-9-7)] Ahn M, et al. (2022) Do as I can, not as I say: Grounding language in robotic affordances. [arXiv:2204.01691v2](https://arxiv.org/abs/2204.01691v2), 2022-08-16.
 
@@ -238,7 +238,7 @@ Online documentation was accessed on 2 November 2026. Section and page numbers r
 
 [[1](part3/ch12_action_execution.md#ref-12-1)] Fielding R T, Nottingham M, Reschke J (eds) (2022) *HTTP Semantics*. RFC 9110. DOI: 10.17487/RFC9110. See §9.2.1–2, §10.2.3, §13.1.1, and §15.3.2–3. [RFC 9110](https://www.rfc-editor.org/rfc/rfc9110.html)
 
-[[2](part3/ch12_action_execution.md#ref-12-2)] Featonby M (n.d.) *Making retries safe with idempotent APIs*. Amazon Builders’ Library. See caller request identity, ACID, semantic equivalence, late arrivals, and differing intents. [Article](https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-APIs/)
+[[2](part3/ch12_action_execution.md#ref-12-2)] Featonby M (n.d.) *Making retries safe with idempotent APIs*. Amazon Builders’ Library. See caller request identity, ACID, semantic equivalence, late arrivals, and differing intents. [Article](https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-apis/)
 
 [[3](part3/ch12_action_execution.md#ref-12-3)] Brooker M (2019) *Timeouts, retries, and backoff with jitter*. AWS Builders’ Library, 5 December 2019. See the discussion of retries across layers, local budgets, and jitter. [Article](https://aws.amazon.com/builders-library/timeouts-retries-and-backoff-with-jitter/)
 
@@ -246,7 +246,7 @@ Online documentation was accessed on 2 November 2026. Section and page numbers r
 
 [[5](part3/ch12_action_execution.md#ref-12-5)] Stripe (n.d.) *Advanced error handling*. Continuously updated official English documentation. See Network errors, Server errors, Idempotency, and Stripe-Should-Retry. [Documentation](https://docs.stripe.com/error-low-level?locale=en-US)
 
-[[6](part3/ch12_action_execution.md#ref-12-6)] Garcia-Molina H, Salem K (1987) *Sagas*. Proceedings of ACM SIGMOD, pp 249–259. <https://doi.org/10.1145/38713.38742>. See compensation and intermediate visibility on printed page 250 and Other Errors on pages 254–255. Sources include the DOI and a publicly available university scan.
+[[6](part3/ch12_action_execution.md#ref-12-6)] Garcia-Molina H, Salem K (1987) *Sagas*. Proceedings of ACM SIGMOD, pp 249–259. <https://doi.org/10.1145/38713.38742>. See compensation and intermediate visibility on printed page 250 and Other Errors on pages 254–255.
 
 [[7](part3/ch12_action_execution.md#ref-12-7)] PostgreSQL Global Development Group (n.d.) *PostgreSQL 18 Documentation: 13.2. Transaction Isolation*. See isolation levels and transaction retries after serialization failures in the official documentation. [PostgreSQL 18](https://www.postgresql.org/docs/18/transaction-iso.html)
 
@@ -276,7 +276,7 @@ Online documentation was accessed on 2 November 2026. Section and page numbers r
 
 [[8](part3/ch13_action_traces_recovery.md#ref-13-8)] Saltzer J H, Reed D P, Clark D D (1984) End-to-End Arguments in System Design. ACM Transactions on Computer Systems 2(4):277–288. DOI: 10.1145/357401.357402. See the authors’ reprint, pp. 2–4. [Authors’ reprint](https://web.mit.edu/Saltzer/www/publications/endtoend/endtoend.pdf)
 
-[[9](part3/ch13_action_traces_recovery.md#ref-13-9)] Garcia-Molina H, Salem K (1987) Sagas. SIGMOD 1987:249–259. DOI: 10.1145/38713.38742. See p. 250 of the original paper. [Paper](https://www.cs.cornell.edu/andru/cs711/2002fa/reading/sagas.pdf)
+[[9](part3/ch13_action_traces_recovery.md#ref-13-9)] Garcia-Molina H, Salem K (1987) Sagas. SIGMOD 1987:249–259. <https://doi.org/10.1145/38713.38742>. See p. 250 of the original paper.
 
 ## [Chapter 14: Agent State, Working Memory, and Context Management](part4/ch14_state_working_memory_context.md)
 

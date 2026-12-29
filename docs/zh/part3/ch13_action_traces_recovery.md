@@ -556,4 +556,4 @@ $$
 
 <a id="ref-13-9"></a>
 
-[9] Garcia-Molina, H., Salem, K. 1987. Sagas. SIGMOD 1987:249—259. DOI: 10.1145/38713.38742。参见原文p.250。 [原文](https://www.cs.cornell.edu/andru/cs711/2002fa/reading/sagas.pdf)
+[9] Garcia-Molina, H., Salem, K. 1987. Sagas. SIGMOD 1987:249—259. <https://doi.org/10.1145/38713.38742>。参见原文第 250 页。

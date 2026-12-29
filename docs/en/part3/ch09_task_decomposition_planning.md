@@ -253,7 +253,7 @@ This path is not a complete real-world feasibility decision. It assumes that act
 
 With $F$ binary propositions and nonnegative integer credit and time budgets $B$ and $T$, the state space has at most $2^F(B+1)(T+1)$ elements. With $F=10$, $B=20$, and $T=10$, the bound is $2^{10}\times21\times11=236{,}544$. The search keys each state by the fact set and both costs already incurred. It discards actions that exceed a resource limit and skips actions that leave the facts unchanged. These rules rely on the absence of unmodeled benefits from waiting or repeating an action. If the search exceeds its separate limit on visited states, it reports `UNKNOWN`. Exhausting the admissible search space without reaching the goal supports `UNSAT_MODEL`.
 
-LLM-Modulo proposes a framework in which models generate candidates and external critics check hard constraints [6](#ref-9-6). This chapter likewise separates candidate generation from trusted checking, without treating the paper title as a theorem that models cannot plan in any setting. Whether a candidate comes from an LLM, a person, or a template, the basis and scope of hard-constraint checks must be stated independently.
+In the LLM-Modulo framework, models propose plans, and external critics check hard constraints and assess soft preferences [6](#ref-9-6). This chapter likewise separates candidate generation from trusted checking, without treating the paper title as a theorem that models cannot plan in any setting. Whether a candidate comes from an LLM, a person, or a template, the basis and scope of hard-constraint checks must be stated independently.
 
 ### 9.3.6 Static Validity Can Still End in Execution Failure
 
@@ -563,7 +563,7 @@ These conditions delineate when structured representations, static validation, a
 
 <a id="ref-9-6"></a>
 
-[6] Kambhampati S, et al. (2024) Position: LLMs can't plan, but can help planning in LLM-Modulo frameworks. [arXiv:2402.01817v3](https://arxiv.org/abs/2402.01817v3), 2024-06-12.
+[6] Kambhampati S, et al. (2024) Position: LLMs can't plan, but can help planning in LLM-Modulo frameworks. *Proceedings of the 41st International Conference on Machine Learning*, [PMLR 235:22895–22907](https://proceedings.mlr.press/v235/kambhampati24a.html). [arXiv:2402.01817v3](https://arxiv.org/abs/2402.01817v3), 2024-06-12.
 
 <a id="ref-9-7"></a>
 

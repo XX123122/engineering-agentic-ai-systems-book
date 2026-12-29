@@ -592,7 +592,7 @@ B12-01 至 B12-06 分别区分了效果唯一性、结果核验、身份映射�
 
 <a id="ref-12-2"></a>
 
-[2] Featonby M. *Making retries safe with idempotent APIs*. Amazon Builders’ Library。重点：调用者请求身份、ACID、语义等价、迟到与不同意图。 [原文](https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-APIs/)
+[2] Featonby M. *Making retries safe with idempotent APIs*. Amazon Builders’ Library。重点：调用者请求身份、ACID、语义等价、迟到与不同意图。 [原文](https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-apis/)
 
 <a id="ref-12-3"></a>
 

@@ -202,7 +202,7 @@
 
 **[5](part3/ch09_task_decomposition_planning.md#ref-9-5)** Valmeekam, K., Marquez, M., Sreedharan, S., & Kambhampati, S. (2023). On the Planning Abilities of Large Language Models: A Critical Investigation. *NeurIPS*, 36. DOI: 10.52202/075280-3320。 [原文](https://papers.neurips.cc/paper_files/paper/2023/hash/efb2072a358cefb75886a315a6fcf880-Abstract-Conference.html)
 
-**[6](part3/ch09_task_decomposition_planning.md#ref-9-6)** Kambhampati, S., et al. (2024). Position: LLMs Can't Plan, But Can Help Planning in LLM-Modulo Frameworks. arXiv:2402.01817v3，2024-06-12。 [原文](https://arxiv.org/abs/2402.01817v3)
+**[6](part3/ch09_task_decomposition_planning.md#ref-9-6)** Kambhampati, S., et al. (2024). Position: LLMs Can't Plan, But Can Help Planning in LLM-Modulo Frameworks. *Proceedings of the 41st International Conference on Machine Learning*, [PMLR 235:22895–22907](https://proceedings.mlr.press/v235/kambhampati24a.html)。arXiv:2402.01817v3，2024-06-12。 [原文](https://arxiv.org/abs/2402.01817v3)
 
 **[7](part3/ch09_task_decomposition_planning.md#ref-9-7)** Ahn, M., et al. (2022). Do As I Can, Not As I Say: Grounding Language in Robotic Affordances. arXiv:2204.01691v2，2022-08-16。 [原文](https://arxiv.org/abs/2204.01691v2)
 
@@ -264,7 +264,7 @@
 
 **[1](part3/ch12_action_execution.md#ref-12-1)** Fielding R T, Nottingham M, Reschke J. *HTTP Semantics*. RFC 9110, 2022. DOI: 10.17487/RFC9110. 重点：§9.2.1—2、§10.2.3、§13.1.1、§15.3.2—3。 [原文](https://www.rfc-editor.org/rfc/rfc9110.html)
 
-**[2](part3/ch12_action_execution.md#ref-12-2)** Featonby M. *Making retries safe with idempotent APIs*. Amazon Builders’ Library。重点：调用者请求身份、ACID、语义等价、迟到与不同意图。 [原文](https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-APIs/)
+**[2](part3/ch12_action_execution.md#ref-12-2)** Featonby M. *Making retries safe with idempotent APIs*. Amazon Builders’ Library。重点：调用者请求身份、ACID、语义等价、迟到与不同意图。 [原文](https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-apis/)
 
 **[3](part3/ch12_action_execution.md#ref-12-3)** Brooker M. *Timeouts, retries, and backoff with jitter*. AWS，2019-12-05。重点：多层重试、局部预算与抖动。官方文档。 [原文](https://aws.amazon.com/builders-library/timeouts-retries-and-backoff-with-jitter/)
 
@@ -304,7 +304,7 @@
 
 **[8](part3/ch13_action_traces_recovery.md#ref-13-8)** Saltzer, J. H., Reed, D. P., Clark, D. D. 1984. End-to-End Arguments in System Design. ACM Transactions on Computer Systems 2(4):277—288. DOI: 10.1145/357401.357402。参见作者重印本pp.2—4。 [原文](https://web.mit.edu/Saltzer/www/publications/endtoend/endtoend.pdf)
 
-**[9](part3/ch13_action_traces_recovery.md#ref-13-9)** Garcia-Molina, H., Salem, K. 1987. Sagas. SIGMOD 1987:249—259. DOI: 10.1145/38713.38742。参见原文p.250。 [原文](https://www.cs.cornell.edu/andru/cs711/2002fa/reading/sagas.pdf)
+**[9](part3/ch13_action_traces_recovery.md#ref-13-9)** Garcia-Molina, H., Salem, K. 1987. Sagas. SIGMOD 1987:249—259. <https://doi.org/10.1145/38713.38742>。参见原文第 250 页。
 
 ## 第14章 智能体状态、工作记忆与上下文管理
 

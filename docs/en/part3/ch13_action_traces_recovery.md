@@ -558,4 +558,4 @@ To preserve that re-entry gate across turns, timeout pauses, or process restarts
 
 <a id="ref-13-9"></a>
 
-[9] Garcia-Molina H, Salem K (1987) Sagas. SIGMOD 1987:249–259. DOI: 10.1145/38713.38742. See p. 250 of the original paper. [Paper](https://www.cs.cornell.edu/andru/cs711/2002fa/reading/sagas.pdf)
+[9] Garcia-Molina H, Salem K (1987) Sagas. SIGMOD 1987:249–259. <https://doi.org/10.1145/38713.38742>. See p. 250 of the original paper.
