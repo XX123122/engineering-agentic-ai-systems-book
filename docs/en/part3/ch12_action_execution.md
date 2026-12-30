@@ -586,13 +586,15 @@ When execution ends in `unknown`, Chapter 12 hands an unresolved record into the
 
 ## References
 
+Unless otherwise noted, online documentation was accessed on 2 November 2026. Check the applicable version when integrating a live service.
+
 <a id="ref-12-1"></a>
 
 [1] Fielding R T, Nottingham M, Reschke J (eds) (2022) *HTTP Semantics*. RFC 9110. DOI: 10.17487/RFC9110. See §9.2.1–2, §10.2.3, §13.1.1, and §15.3.2–3. [RFC 9110](https://www.rfc-editor.org/rfc/rfc9110.html)
 
 <a id="ref-12-2"></a>
 
-[2] Featonby M (n.d.) *Making retries safe with idempotent APIs*. Amazon Builders’ Library. See caller request identity, ACID, semantic equivalence, late arrivals, and differing intents. [Article](https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-apis/)
+[2] Featonby M (2021) *Making retries safe with idempotent APIs*. AWS Builder Center. Accessed 30 December 2026. See caller request identity, ACID, semantic equivalence, late arrivals, and differing intents. [Article](https://builder.aws.com/content/3Ev0BENTyBr0XxzRk5FDZzgNYos/making-retries-safe-with-idempotent-apis)
 
 <a id="ref-12-3"></a>
 
@@ -629,5 +631,3 @@ When execution ends in `unknown`, Chapter 12 hands an unresolved record into the
 <a id="ref-12-11"></a>
 
 [11] Python Software Foundation (n.d.) *sqlite3 — DB-API 2.0 interface for SQLite databases*. Official Python 3.11 documentation. See Connection.backup, the connection context manager, and transaction control. [Python 3.11](https://docs.python.org/3.11/library/sqlite3.html)
-
-Online documentation was accessed on November 2, 2026. Check the applicable version when integrating a live service.

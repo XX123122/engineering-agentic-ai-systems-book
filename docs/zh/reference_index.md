@@ -260,11 +260,11 @@
 
 [返回本章](part3/ch12_action_execution.md)。
 
-在线资料访问日期为 2026 年 11 月 2 日。
+除另行注明外，在线资料访问日期为 2026 年 11 月 2 日。
 
 **[1](part3/ch12_action_execution.md#ref-12-1)** Fielding R T, Nottingham M, Reschke J. *HTTP Semantics*. RFC 9110, 2022. DOI: 10.17487/RFC9110. 重点：§9.2.1—2、§10.2.3、§13.1.1、§15.3.2—3。 [原文](https://www.rfc-editor.org/rfc/rfc9110.html)
 
-**[2](part3/ch12_action_execution.md#ref-12-2)** Featonby M. *Making retries safe with idempotent APIs*. Amazon Builders’ Library。重点：调用者请求身份、ACID、语义等价、迟到与不同意图。 [原文](https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-apis/)
+**[2](part3/ch12_action_execution.md#ref-12-2)** Featonby M (2021). *Making retries safe with idempotent APIs*. AWS Builder Center. [2026-12-30]。重点：调用者请求身份、ACID、语义等价、迟到与不同意图。 [原文](https://builder.aws.com/content/3Ev0BENTyBr0XxzRk5FDZzgNYos/making-retries-safe-with-idempotent-apis)
 
 **[3](part3/ch12_action_execution.md#ref-12-3)** Brooker M. *Timeouts, retries, and backoff with jitter*. AWS，2019-12-05。重点：多层重试、局部预算与抖动。官方文档。 [原文](https://aws.amazon.com/builders-library/timeouts-retries-and-backoff-with-jitter/)
 

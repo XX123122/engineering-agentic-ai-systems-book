@@ -236,9 +236,11 @@ Online documentation was accessed on 2 November 2026. Section and page numbers r
 
 ## [Chapter 12: Action Execution and External Operations](part3/ch12_action_execution.md)
 
+Unless otherwise noted, online documentation was accessed on 2 November 2026. Check the applicable version when integrating a live service.
+
 [[1](part3/ch12_action_execution.md#ref-12-1)] Fielding R T, Nottingham M, Reschke J (eds) (2022) *HTTP Semantics*. RFC 9110. DOI: 10.17487/RFC9110. See §9.2.1–2, §10.2.3, §13.1.1, and §15.3.2–3. [RFC 9110](https://www.rfc-editor.org/rfc/rfc9110.html)
 
-[[2](part3/ch12_action_execution.md#ref-12-2)] Featonby M (n.d.) *Making retries safe with idempotent APIs*. Amazon Builders’ Library. See caller request identity, ACID, semantic equivalence, late arrivals, and differing intents. [Article](https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-apis/)
+[[2](part3/ch12_action_execution.md#ref-12-2)] Featonby M (2021) *Making retries safe with idempotent APIs*. AWS Builder Center. Accessed 30 December 2026. See caller request identity, ACID, semantic equivalence, late arrivals, and differing intents. [Article](https://builder.aws.com/content/3Ev0BENTyBr0XxzRk5FDZzgNYos/making-retries-safe-with-idempotent-apis)
 
 [[3](part3/ch12_action_execution.md#ref-12-3)] Brooker M (2019) *Timeouts, retries, and backoff with jitter*. AWS Builders’ Library, 5 December 2019. See the discussion of retries across layers, local budgets, and jitter. [Article](https://aws.amazon.com/builders-library/timeouts-retries-and-backoff-with-jitter/)
 
